@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simulador Chat → N8N Webhook</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="chat">
+    <div class="header">💬 Chat de prueba → n8n Webhook</div>
+    <div id="log" class="log"></div>
+    <div class="input-area">
+      <input id="input" type="text" placeholder="Escribe algo..." />
+      <button id="send">Enviar</button>
+    </div>
+  </div>
+<div id="charts-table-wrapper" style="display: flex; flex-direction: column; align-items: center; gap: 30px; margin: 20px auto;">
+  <div id="charts-container" style="width: 600px;">
+    <canvas id="pieChart"></canvas>
+    <canvas id="barChart"></canvas>
+    <canvas id="lineChart"></canvas>
+  </div>
+  <div id="tableContainer" style="width: 600px;"></div>
+</div>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/chat.js"></script>
+</body>
+</html>
